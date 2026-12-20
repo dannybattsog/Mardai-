@@ -62,7 +62,7 @@ export const HomeSeriesSpotlight: React.FC<HomeSeriesSpotlightProps> = ({
               </div>
 
               <p className="text-sm sm:text-base font-light text-[#1A1A1A]/85 leading-relaxed">
-                100 frameworks designed to help you think better, make better decisions, understand yourself and others to lead a fulfilling life and career. Currently in final production — pre-order guarantees first-edition boxed shipment.
+                Give the Gift of Growth: 100 frameworks designed to help you think better, make better decisions, understand yourself and others to lead a fulfilling life and career. Available for delivery by Christmas and New Year in Calgary.
               </p>
 
               {/* What's in the box */}
@@ -78,8 +78,8 @@ export const HomeSeriesSpotlight: React.FC<HomeSeriesSpotlightProps> = ({
               {/* Price + Big Gold Buy Button */}
               <div className="pt-1 space-y-3">
                 <div className="flex items-baseline gap-3">
-                  <span className="text-3xl sm:text-4xl font-black font-mono text-[#1A1A1A] tracking-tight">
-                    CA$129.00
+                  <span className="text-2xl sm:text-3xl font-black font-mono text-[#1A1A1A] tracking-tight">
+                    The Gift of Growth
                   </span>
                   <span className="text-xs font-mono uppercase tracking-widest text-[#1A1A1A]/65">
                     Collection 01 • First Edition
@@ -93,7 +93,7 @@ export const HomeSeriesSpotlight: React.FC<HomeSeriesSpotlightProps> = ({
                     rel="noopener noreferrer"
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#D4AF37] hover:bg-[#c5a12f] text-[#0A2540] px-8 py-4 text-sm font-black uppercase tracking-[0.16em] transition-all font-mono shadow-lg"
                   >
-                    <span>Pre-Order Now — CA$129</span>
+                    <span>Order now $30 off - CA$99</span>
                     <ArrowRight className="w-4 h-4" />
                   </a>
 
@@ -106,6 +106,10 @@ export const HomeSeriesSpotlight: React.FC<HomeSeriesSpotlightProps> = ({
                     <ArrowRight className="w-3.5 h-3.5 text-[#D4AF37]" />
                   </button>
                 </div>
+
+                <p className="text-xs font-mono font-bold tracking-wider text-[#9E5623]">
+                  Promo code: CHRISTMAS30
+                </p>
 
                 <p className="text-[11px] font-mono text-[#1A1A1A]/70">
                   One-time payment · Secure checkout via Stripe

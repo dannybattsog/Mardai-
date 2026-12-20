@@ -198,8 +198,8 @@ export const SeriesView: React.FC<SeriesViewProps> = ({
               {/* Price + Big Gold Buy Button */}
               <div className="pt-1 space-y-3">
                 <div className="flex items-baseline gap-3">
-                  <span className="text-3xl sm:text-4xl font-black font-mono text-white tracking-tight">
-                    CA$129.00
+                  <span className="text-2xl sm:text-3xl font-black font-mono text-white tracking-tight">
+                    The Gift of Growth
                   </span>
                   <span className="text-xs font-mono uppercase tracking-widest text-white/60">
                     Collection 01 • First Edition
@@ -213,10 +213,14 @@ export const SeriesView: React.FC<SeriesViewProps> = ({
                     rel="noopener noreferrer"
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#D4AF37] hover:bg-[#c5a12f] text-[#0A2540] px-8 py-4 text-sm font-black uppercase tracking-[0.16em] transition-all font-mono shadow-xl"
                   >
-                    <span>Pre-Order Now — CA$129</span>
+                    <span>Order now $30 off - CA$99</span>
                     <ArrowRight className="w-4 h-4" />
                   </a>
                 </div>
+
+                <p className="text-xs font-mono font-bold tracking-wider text-[#D4AF37]">
+                  Promo code: CHRISTMAS30
+                </p>
 
                 <p className="text-[11px] font-mono text-white/65">
                   One-time payment · Secure checkout via Stripe ·{' '}
