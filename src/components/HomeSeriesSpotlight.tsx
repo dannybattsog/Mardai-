@@ -1,7 +1,7 @@
 import React from 'react';
 import { PageId } from '../types';
 import { ArrowRight, Sparkles } from 'lucide-react';
-import seriesCollectionImg from '../assets/images/regenerated_image_1791994218671.png';
+import seriesCollectionImg from '../assets/images/regenerated_image_1798256187052.png';
 
 // Stripe Payment Link for the Human Systems first-release deck (CA$129, one-time).
 const STRIPE_HUMAN_SYSTEMS_URL = 'https://buy.stripe.com/8x23cw9R00OJ53WchUdIA00';
